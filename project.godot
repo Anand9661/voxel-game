@@ -1,0 +1,46 @@
+[gd_project]
+
+config_version=5
+
+_global_script_classes=[{
+"base": "Node3D",
+"class": "&quot;Chunk&quot;",
+"language": "&quot;GDScript&quot;",
+"path": "res://scripts/voxel/chunk.gd"
+}, {
+"base": "Node3D",
+"class": "&quot;ChunkManager&quot;",
+"language": "&quot;GDScript&quot;",
+"path": "res://scripts/voxel/chunk_manager.gd"
+}, {
+"base": "Node3D",
+"class": "&quot;Player&quot;",
+"language": "&quot;GDScript&quot;",
+"path": "res://scripts/player/player.gd"
+}]
+
+_global_script_class_icons={
+"Chunk": "",
+"ChunkManager": "",
+"Player": ""
+}
+
+[application]
+
+config/name="Voxel Game"
+config/version="0.1.0"
+config/description="A Minecraft-inspired voxel game built with Godot"
+config/icon="res://assets/icon.svg"
+run/main_scene="res://scenes/main.tscn"
+
+[physics]
+
+3d/default_gravity=9.8
+3d/default_linear_damp=0.1
+3d/default_angular_damp=0.1
+
+[rendering]
+
+global_illumination/caustics/caustics_enabled=false
+environment/ambient_light/enabled=true
+environment/ambient_light/energy=1.0
